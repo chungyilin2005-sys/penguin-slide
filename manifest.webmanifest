@@ -1,0 +1,26 @@
+{
+  "name": "圓圓滑回家",
+  "short_name": "圓圓滑回家",
+  "description": "小企鵝一滑就停不下來，30 關冰面滑行解謎。",
+  "lang": "zh-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b4a6f",
+  "theme_color": "#0b4a6f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
